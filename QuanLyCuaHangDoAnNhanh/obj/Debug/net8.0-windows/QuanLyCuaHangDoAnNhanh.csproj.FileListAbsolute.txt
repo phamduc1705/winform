@@ -58,4 +58,4 @@ C:\Users\Giang\OneDrive\HTML & CSS\QuanLyCuaHangDoAnNhanh\QuanLyCuaHangDoAnNhanh
 C:\Users\Giang\OneDrive\HTML & CSS\QuanLyCuaHangDoAnNhanh\QuanLyCuaHangDoAnNhanh\obj\Debug\net8.0-windows\QuanLyCuaHangDoAnNhanh.genruntimeconfig.cache
 C:\Users\Giang\OneDrive\HTML & CSS\QuanLyCuaHangDoAnNhanh\QuanLyCuaHangDoAnNhanh\obj\Debug\net8.0-windows\ref\QuanLyCuaHangDoAnNhanh.dll
 C:\Users\Giang\OneDrive\HTML & CSS\QuanLyCuaHangDoAnNhanh\QuanLyCuaHangDoAnNhanh\obj\Debug\net8.0-windows\QuanLyCuaHangDoAnNhanh.Main.resources
-C:\Users\Giang\OneDrive\HTML & CSS\QuanLyCuaHangDoAnNhanh\QuanLyCuaHangDoAnNhanh\obj\Debug\net8.0-windows\QuanLyCuaHangDoAnNhanh.UserControl1.resources
+C:\Users\Giang\OneDrive\HTML & CSS\QuanLyCuaHangDoAnNhanh\QuanLyCuaHangDoAnNhanh\obj\Debug\net8.0-windows\QuanLyCuaHangDoAnNhanh.sourcelink.json
